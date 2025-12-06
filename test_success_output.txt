@@ -1,0 +1,32 @@
+Feature: Google Search Validation
+
+  @google
+  Scenario: Search for a term on Google             # features/google_search.feature:4
+  [HOOK] Starting Scenario: Search for a term on Google
+    Given I am on the Google homepage               # features/step_definitions/google_steps.rb:3
+    [HOOK - AfterStep] Finished step: I am on the Google homepage | Result: ✓
+      -> Screenshot saved: screenshots/step_0_after_I_am_on_the_Google_homepage_20251206-110904.png
+    When I search for "Capybara testing"            # features/step_definitions/google_steps.rb:11
+    [HOOK - AfterStep] Finished step: I search for "Capybara testing" | Result: ✓
+      -> Screenshot saved: screenshots/step_0_after_I_search_for__Capybara_testing__20251206-110905.png
+    Then I should see results related to "Capybara" # features/step_definitions/google_steps.rb:19
+    [HOOK - AfterStep] Finished step: I should see results related to "Capybara" | Result: ✓
+      -> Screenshot saved: screenshots/step_0_after_I_should_see_results_related_to__Capybara__20251206-110907.png
+  [HOOK] Finished Scenario: Search for a term on Google
+
+1 scenario (1 passed)
+3 steps (3 passed)
+0m16.783s
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ Share your Cucumber Report with your team at https://reports.cucumber.io     │
+│                                                                              │
+│ Command line option:    --publish                                            │
+│ Environment variable:   CUCUMBER_PUBLISH_ENABLED=true                        │
+│ cucumber.yml:           default: --publish                                   │
+│                                                                              │
+│ More information at https://cucumber.io/docs/cucumber/environment-variables/ │
+│                                                                              │
+│ To disable this message, specify CUCUMBER_PUBLISH_QUIET=true or use the      │
+│ --publish-quiet option. You can also add this to your cucumber.yml:          │
+│ default: --publish-quiet                                                     │
+└──────────────────────────────────────────────────────────────────────────────┘
